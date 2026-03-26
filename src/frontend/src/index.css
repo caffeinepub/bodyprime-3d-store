@@ -1,0 +1,123 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    --background: 0.07 0 0;
+    --foreground: 0.97 0.003 240;
+    --card: 0.12 0.01 195;
+    --card-foreground: 0.97 0.003 240;
+    --popover: 0.1 0.005 195;
+    --popover-foreground: 0.97 0.003 240;
+    --primary: 0.87 0.25 152;
+    --primary-foreground: 0.07 0 0;
+    --secondary: 0.14 0.01 195;
+    --secondary-foreground: 0.97 0.003 240;
+    --muted: 0.15 0.005 195;
+    --muted-foreground: 0.73 0.01 240;
+    --accent: 0.87 0.25 152;
+    --accent-foreground: 0.07 0 0;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.97 0 0;
+    --border: 0.87 0.25 152 / 20%;
+    --input: 0.87 0.25 152 / 15%;
+    --ring: 0.87 0.25 152;
+    --chart-1: 0.87 0.25 152;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.83 0.15 85;
+    --chart-4: 0.628 0.265 303.9;
+    --chart-5: 0.645 0.246 16.439;
+    --sidebar: 0.1 0.005 195;
+    --sidebar-foreground: 0.97 0.003 240;
+    --sidebar-primary: 0.87 0.25 152;
+    --sidebar-primary-foreground: 0.07 0 0;
+    --sidebar-accent: 0.14 0.01 195;
+    --sidebar-accent-foreground: 0.97 0.003 240;
+    --sidebar-border: 0.87 0.25 152 / 20%;
+    --sidebar-ring: 0.87 0.25 152;
+  }
+
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", sans-serif;
+    background-color: #0a0a0a;
+    color: #f2f5f7;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0a0a0a;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #00ff8844;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #00ff8888;
+  }
+}
+
+@layer components {
+  .glow-green {
+    box-shadow: 0 0 20px #00ff8866, 0 0 40px #00ff8833;
+  }
+  .glow-green-sm {
+    box-shadow: 0 0 10px #00ff8855, 0 0 20px #00ff8822;
+  }
+  .glow-text {
+    text-shadow: 0 0 10px #00ff88, 0 0 20px #00ff8877;
+  }
+  .card-dark {
+    background: #0f1416;
+    border: 1px solid #00ff8833;
+    border-radius: 12px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+  .card-dark:hover {
+    border-color: #00ff88;
+    box-shadow: 0 0 20px #00ff8444, 0 0 40px #00ff8822;
+  }
+  .btn-green {
+    background: #00ff88;
+    color: #000;
+    border-radius: 9999px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    transition: all 0.2s ease;
+  }
+  .btn-green:hover {
+    box-shadow: 0 0 20px #00ff8888, 0 0 40px #00ff8844;
+    transform: translateY(-1px);
+  }
+  .btn-outline-green {
+    border: 1.5px solid #00ff88;
+    color: #00ff88;
+    border-radius: 9999px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    transition: all 0.2s ease;
+    background: transparent;
+  }
+  .btn-outline-green:hover {
+    background: #00ff8811;
+    box-shadow: 0 0 15px #00ff8844;
+  }
+  .neon-border {
+    border: 1px solid #00ff88;
+    box-shadow: 0 0 10px #00ff8833, inset 0 0 10px #00ff8811;
+  }
+}
